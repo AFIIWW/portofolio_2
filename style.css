@@ -1,0 +1,44 @@
+    :root { --gold: #e5b324; }
+
+    html { scroll-behavior: smooth; }
+
+    body { background: #111418; color: #fff; }
+
+    .text-gold { color: var(--gold) !important; }
+
+    .btn-gold { background: var(--gold); color: #111; font-weight: 700; border: 2px solid var(--gold); }
+    .btn-gold:hover { background: #c49619; border-color: #c49619; color: #111; }
+
+    .btn-outline-gold { color: var(--gold); border: 2px solid var(--gold); font-weight: 700; }
+    .btn-outline-gold:hover { background: var(--gold); color: #111; }
+
+    .section-title::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 4px;
+    background: var(--gold);
+    margin: 8px auto 0;
+    border-radius: 2px;
+    }
+
+    .card-dark { background: #1c2127; border: 1px solid #2c343e; transition: .3s; }
+    .card-dark:hover { border-color: var(--gold); transform: translateY(-4px); }
+
+    .card-img-top { height: 160px; object-fit: cover; }
+
+    .bg-alt { background: #171b21; }
+
+    .navbar { border-bottom: 1px solid #332d16; }
+    .nav-link:hover { color: var(--gold) !important; }
+
+    .profile-img { max-width: 300px; border: 3px solid var(--gold); border-radius: 16px; }
+
+    .logo-text { letter-spacing: 4px; }
+
+    .hero-foto {
+        min-height: 85vh;
+        background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("foto.jpeg/card_foto.jpeg") center / cover no-repeat;
+    }
